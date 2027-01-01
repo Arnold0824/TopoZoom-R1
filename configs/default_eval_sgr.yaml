@@ -1,0 +1,36 @@
+# Default Evaluation, Upfront Confidence Readout, and Selective Risk Control configuration
+model:
+  checkpoint_path: "./checkpoints/stage2_ceg_grpo_merged"
+  tensor_parallel_size: 1
+  max_model_len: 16384
+  gpu_memory_utilization: 0.88
+  limit_images: 10
+
+canvas:
+  global_max_side: 980
+  crop_max_side: 560
+  crop_min_side: 336
+  grid_step: 200
+  draw_grid: true
+  stamp_headers: true
+  allow_direct_answer: true
+
+data:
+  xlrs_root: "${XLRS_ROOT}"
+  rshr_root: "${RSHR_ROOT}"
+  calibration_jsonl: "./outputs/splits/calibration_disjoint.jsonl"
+  output_dir: "./outputs/eval_sgr"
+
+risk_control:
+  seeds: [20261227, 20261228, 20261229]
+  default_seed: 20261227
+  default_num_views: 1           # Pareto-optimal single-round zooming + deferral
+  shifted_multiview_num_views: 4 # Optional shifted re-cropping audit
+  entropy_quantile: 0.75
+  lock_pixel_boxes: true
+  sgr:
+    alpha_target: 0.15
+    delta: 0.05
+    bonferroni_grid_size: 25
+  marginal_crc:
+    alpha_targets: [0.05, 0.10]

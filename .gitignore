@@ -1,0 +1,37 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Packaging / build artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Testing & coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local environment & secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Experiment outputs, checkpoints, and local datasets
+checkpoints/
+outputs/
+logs/
+data/
+datasets/
+models/
+
+# OS & editor files
+.DS_Store
+._*
+Thumbs.db
+.vscode/
+.idea/

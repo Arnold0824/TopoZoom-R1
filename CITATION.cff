@@ -1,0 +1,59 @@
+cff-version: 1.2.0
+title: "Zoom Once, Defer When Unsure: Multi-Region Visual Reasoning for Ultra-High-Resolution Remote Sensing"
+message: "If you use TopoZoom-R1 in your research, please cite our paper."
+type: software
+authors:
+  - family-names: Li
+    given-names: Runlin
+    email: lirunlin@guc.edu.cn
+    affiliation: "School of Intelligent Technology, Geely University of China"
+    orcid: "https://orcid.org/0009-0009-3526-3728"
+  - family-names: Yin
+    given-names: Mingxu
+    affiliation: "School of Intelligent Technology, Geely University of China"
+    orcid: "https://orcid.org/0009-0004-0391-9773"
+  - family-names: Liu
+    given-names: Rui
+    affiliation: "School of Intelligent Technology, Geely University of China"
+    orcid: "https://orcid.org/0009-0008-3221-5141"
+  - family-names: Peng
+    given-names: Qin
+    affiliation: "School of Intelligent Technology, Geely University of China"
+    orcid: "https://orcid.org/0009-0006-3057-1279"
+  - family-names: Wen
+    given-names: Qiang
+    affiliation: "School of Intelligent Technology, Geely University of China"
+    orcid: "https://orcid.org/0009-0001-9610-4175"
+repository-code: "https://github.com/Arnold0824/TopoZoom-R1"
+url: "https://github.com/Arnold0824/TopoZoom-R1"
+license: MIT
+version: "1.0.0"
+date-released: "2027-01-01"
+keywords:
+  - ultra-high-resolution remote sensing
+  - vision-language models
+  - multi-region visual reasoning
+  - selective risk control
+  - conformal risk control
+  - active zooming
+preferred-citation:
+  type: article
+  title: "Zoom Once, Defer When Unsure: Multi-Region Visual Reasoning for Ultra-High-Resolution Remote Sensing"
+  authors:
+    - family-names: Li
+      given-names: Runlin
+      orcid: "https://orcid.org/0009-0009-3526-3728"
+    - family-names: Yin
+      given-names: Mingxu
+      orcid: "https://orcid.org/0009-0004-0391-9773"
+    - family-names: Liu
+      given-names: Rui
+      orcid: "https://orcid.org/0009-0008-3221-5141"
+    - family-names: Peng
+      given-names: Qin
+      orcid: "https://orcid.org/0009-0006-3057-1279"
+    - family-names: Wen
+      given-names: Qiang
+      orcid: "https://orcid.org/0009-0001-9610-4175"
+  journal: "IEEE Transactions on Geoscience and Remote Sensing"
+  year: 2027
